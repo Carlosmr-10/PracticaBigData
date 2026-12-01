@@ -1,0 +1,17 @@
+comprobacion,esperado,obtenido,estado
+filas tabla = filas Parquet,1200000,1200000,OK
+filas = 1.200.000 esperadas,1200000,1200000,OK
+review_id único,1200000,1200000,OK
+textos vacíos o NULL,0,0,OK
+celdas idioma x nota,30,30,OK
+celdas con n distinto de 40.000,0,0,OK
+medianas de longitud SQL vs Python (máx. diferencia),0.0,0.0,OK
+suma de n en 02 = 1.200.000,1200000,1200000,OK
+reseñas con exclamación SQL vs Python (máx. diferencia),0,0,OK
+total con exclamación SQL vs Python,166888,166888,OK
+filas con texto repetido SQL vs Python (máx. diferencia),0,0,OK
+filas repetidas: 07 vs dup_count>1,13101,13101,OK
+suma n_limpio en 04,1186761,1186761,OK
+Spearman SQL vs pandas (máx. diferencia),0.0,0.0,OK
+categorías (>=1000) + pequeñas = 200.000 por idioma,0,0,OK
+plantilla zh: suma 09 vs columna,874,874,OK

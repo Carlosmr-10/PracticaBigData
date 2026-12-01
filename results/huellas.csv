@@ -1,0 +1,13 @@
+fichero,filas,sha256_16
+01_perfil_general.csv,30,ad2b05a32a417b67
+02_longitud_por_estrellas.csv,30,5ae09a6a480aedfa
+03_exclamacion_por_estrellas.csv,30,1bf1ef83b8df9404
+04_robustez_sin_duplicados.csv,30,9f0b49e1b87e0fa3
+05_categorias_negativas.csv,167,2aa652fbe9f602ef
+06_consistencia_categorias.csv,15,b884df9e68692cee
+07_duplicados.csv,6,441f1d40715055fc
+08_textos_mas_repetidos.csv,20,f33f9cc8b3096b3c
+09_plantilla_zh.csv,5,3b7c23597d1b630a
+10_resumen_totales.csv,11,c25f77143ed7bd91
+11_comparacion_robustez.csv,30,7ad970e836005954
+12_resumen_por_idioma.csv,6,df2a4a2c7e863f83

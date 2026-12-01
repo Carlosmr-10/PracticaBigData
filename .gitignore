@@ -1,0 +1,10 @@
+# Datos: se descargan con scripts/download.py, no se suben
+data/
+# Configuración MCP local (la versión sin rutas personales es .mcp.json.example)
+.mcp.json
+.claude/settings.local.json
+# Entorno de Python
+.venv/
+__pycache__/
+*.pyc
+.env

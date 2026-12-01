@@ -1,0 +1,16 @@
+idioma_a,idioma_b,n_categorias_comunes,spearman
+de,en,27,0.8
+de,es,29,0.748
+de,fr,29,0.846
+de,ja,26,0.73
+de,zh,22,0.442
+en,es,27,0.597
+en,fr,27,0.724
+en,ja,25,0.681
+en,zh,21,0.655
+es,fr,30,0.882
+es,ja,26,0.42
+es,zh,22,0.259
+fr,ja,26,0.529
+fr,zh,22,0.347
+ja,zh,21,0.288

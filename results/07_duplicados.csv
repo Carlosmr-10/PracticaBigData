@@ -1,0 +1,7 @@
+language,n_filas,textos_repetidos,filas_con_texto_repetido,pct_filas_repetidas,textos_con_notas_distintas,filas_con_notas_distintas
+de,200000,454,1313,0.66,224,812
+en,200000,310,884,0.44,152,510
+es,200000,747,2483,1.24,398,1654
+fr,200000,640,2368,1.18,311,1637
+ja,200000,193,396,0.2,13,31
+zh,200000,1917,5657,2.83,231,1246

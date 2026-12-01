@@ -1,0 +1,16 @@
+idioma_a,idioma_b,n_categorias_comunes,spearman
+de,en,27,nan
+de,es,29,nan
+de,fr,29,nan
+de,ja,26,nan
+de,zh,22,nan
+en,es,27,nan
+en,fr,27,nan
+en,ja,25,nan
+en,zh,21,nan
+es,fr,30,nan
+es,ja,26,nan
+es,zh,22,nan
+fr,ja,26,nan
+fr,zh,22,nan
+ja,zh,21,nan

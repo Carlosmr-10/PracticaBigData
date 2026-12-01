@@ -1,0 +1,12 @@
+medida,valor
+categorias_distintas,31
+filas_con_exclamacion,166888
+filas_con_exclamacion_solo_ascii,111842
+filas_con_notas_distintas,5890
+filas_con_texto_repetido,13101
+filas_excluidas_robustez,13239
+filas_limpias,1186761
+filas_plantilla_zh,874
+filas_totales,1200000
+textos_con_notas_distintas,1329
+textos_repetidos,4261

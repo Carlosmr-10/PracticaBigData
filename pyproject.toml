@@ -1,0 +1,19 @@
+[project]
+name = "analista-amazon-multilingue"
+version = "1.0.0"
+description = "Práctica Big Data con IA: cómo cambia la forma de escribir reseñas de Amazon con la nota, en seis idiomas."
+readme = "README.md"
+# Misma versión de Python que el repositorio del seminario.
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Tiene que coincidir con la DuckDB de mcp-server-motherduck 1.1.0:
+    # un fichero escrito por una DuckDB más nueva no lo abre el servidor MCP.
+    "duckdb==1.5.6",
+    "huggingface-hub>=0.34",
+    "pandas>=2.2",
+    "pyarrow>=18",
+    "mcp>=1.2",  # solo para scripts/check_mcp.py
+]
+
+[tool.uv]
+package = false
