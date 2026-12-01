@@ -9,6 +9,7 @@ Escribe el resultado en results/mcp_solo_lectura.txt.
 
 import asyncio
 import json
+import os
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -20,7 +21,9 @@ async def main():
     if not DATABASE_PATH.exists():
         raise SystemExit("Falta la base. Ejecuta antes: uv run scripts/prepare.py")
     cfg = json.loads((ROOT / ".mcp.json.example").read_text(encoding="utf-8"))["mcpServers"]["duckdb"]
-    params = StdioServerParameters(command=cfg["command"], args=cfg["args"], cwd=str(ROOT))
+    # env completo: el cliente MCP pasa por defecto un entorno mínimo y uvx puede perder
+    # la configuración de red (proxy, certificados) del sistema.
+    params = StdioServerParameters(command=cfg["command"], args=cfg["args"], cwd=str(ROOT), env=dict(os.environ))
     lines = []
     async with stdio_client(params) as (read, write):
         async with ClientSession(read, write) as session:
